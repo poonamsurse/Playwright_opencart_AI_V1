@@ -1,0 +1,76 @@
+{
+  "product": {
+    "title": "Playwright API Test Product",
+    "price": 99.95,
+    "description": "Deterministic product fixture for Fake Store API tests.",
+    "image": "https://i.pravatar.cc",
+    "category": "electronics"
+  },
+  "updatedProduct": {
+    "title": "Playwright API Updated Product",
+    "price": 89.95,
+    "description": "Updated deterministic product fixture.",
+    "image": "https://i.pravatar.cc",
+    "category": "electronics"
+  },
+  "user": {
+    "email": "playwright-api-user@example.com",
+    "username": "playwright_api_user",
+    "password": "test-only-password",
+    "name": {
+      "firstname": "Playwright",
+      "lastname": "ApiUser"
+    },
+    "address": {
+      "city": "Test City",
+      "street": "API Test Street",
+      "number": 10,
+      "zipcode": "12345",
+      "geolocation": {
+        "lat": "0",
+        "long": "0"
+      }
+    },
+    "phone": "555-0100"
+  },
+  "updatedUser": {
+    "email": "playwright-api-updated@example.com",
+    "username": "playwright_api_updated",
+    "password": "test-only-updated-password",
+    "name": {
+      "firstname": "Updated",
+      "lastname": "ApiUser"
+    },
+    "address": {
+      "city": "Updated Test City",
+      "street": "Updated API Street",
+      "number": 20,
+      "zipcode": "54321",
+      "geolocation": {
+        "lat": "1",
+        "long": "1"
+      }
+    },
+    "phone": "555-0101"
+  },
+  "cart": {
+    "userId": 1,
+    "date": "2020-03-03",
+    "products": [
+      {
+        "productId": 1,
+        "quantity": 1
+      }
+    ]
+  },
+  "updatedCart": {
+    "userId": 1,
+    "date": "2020-03-04",
+    "products": [
+      {
+        "productId": 1,
+        "quantity": 2
+      }
+    ]
+  }
+}
